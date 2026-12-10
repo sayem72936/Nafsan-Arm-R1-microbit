@@ -453,3 +453,5 @@ python build_firmware.py       # MakeCode/robot.ts -> .hex (needs Node.js + pxt,
 in `CAD/`, `MakeCode/` and `PhoneApp/`) is licensed **CC BY-NC-SA 4.0**: free to build, change and
 share for **non-commercial** use, with credit, under the same licence. Selling printed parts, kits
 or robots made from these files needs written permission. See [LICENSE](LICENSE).
+
+BBC micro:bit is a trademark of the Micro:bit Educational Foundation. NAFSAN ROBOTICS is not connected with or endorsed by the Foundation.
