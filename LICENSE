@@ -1,0 +1,25 @@
+NAFSAN ARM R1 - licence
+Copyright (c) 2026 NAFSAN ROBOTICS
+
+The whole project - the 3D designs (STL/ and CAD/), pictures (Images/), README.md, the build guide
+PDF, and all code (CAD/, Arduino/, PhoneApp/) - is licensed under the
+
+    Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International licence
+    (CC BY-NC-SA 4.0)
+    https://creativecommons.org/licenses/by-nc-sa/4.0/
+    Full legal text: https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode
+
+In short (the legal text above is what counts):
+
+  You may  - print, build, use, copy and share the robot, the files and the code;
+           - change them and build on them.
+  If you   - give credit: "NAFSAN ARM R1 by NAFSAN ROBOTICS", with a link to the original,
+             and say what you changed;
+           - share your changes under this same licence (CC BY-NC-SA 4.0).
+  You may NOT use any of it for commercial purposes. Selling the printed parts, kits, robots,
+  the code or anything made from these files needs written permission from NAFSAN ROBOTICS.
+
+Personal, school, club and other non-commercial use is welcome.
+
+THE FILES AND CODE ARE PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND. Building and using the robot
+(lithium cells, soldering, moving parts) is at your own risk.

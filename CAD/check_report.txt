@@ -1,0 +1,79 @@
+NAFSAN ARM R1 - fit and collision tests
+============================================================
+1  Printed parts
+  [OK] base: one solid, on the bed  -  140.0 x 110.0 x 46.0 mm, 1 piece(s), 109.2 cm3
+  [OK] lid: one solid, on the bed  -  140.0 x 110.0 x 11.8 mm, 1 piece(s), 62.5 cm3
+  [OK] turntable: one solid, on the bed  -  90.0 x 90.0 x 54.3 mm, 1 piece(s), 38.8 cm3
+  [OK] link (x2): one solid, on the bed  -  98.5 x 23.0 x 10.2 mm, 1 piece(s), 9.9 cm3
+  [OK] palm: one solid, on the bed  -  61.5 x 33.0 x 19.6 mm, 1 piece(s), 8.2 cm3
+  [OK] jaw A: one solid, on the bed  -  55.7 x 18.9 x 12.7 mm, 1 piece(s), 3.8 cm3
+  [OK] jaw B: one solid, on the bed  -  55.0 x 19.0 x 12.7 mm, 1 piece(s), 3.9 cm3
+  [OK] cube: one solid, on the bed  -  20.0 x 20.0 x 20.0 mm, 1 piece(s), 7.8 cm3
+2  Servos in their windows
+  [OK] base servo in the lid  -  overlap -0.00 mm3, pulled out along its shaft: max 0.00 mm3
+  [OK] shoulder servo in the tower  -  overlap -0.00 mm3, pulled out along its shaft: max 0.00 mm3
+  [OK] elbow servo in the upper arm  -  overlap 0.00 mm3, pulled out along its shaft: max 0.00 mm3
+  [OK] wrist servo in the forearm  -  overlap 0.00 mm3, pulled out along its shaft: max 0.00 mm3
+  [OK] gripper servo in the palm  -  overlap -0.00 mm3, pulled out along its shaft: max 0.00 mm3
+3  Servo screws (M2 self-tapping, 2 per servo)
+  [OK] base servo in the lid  -  hole -19.4: in the hole 0.00, plastic around it 30 mm3; hole +8.4: in the hole 0.00, plastic around it 30 mm3
+  [OK] shoulder servo in the tower  -  hole -19.4: in the hole 0.00, plastic around it 30 mm3; hole +8.4: in the hole 0.00, plastic around it 30 mm3
+  [OK] elbow servo in the upper arm  -  hole -19.4: in the hole 0.00, plastic around it 30 mm3; hole +8.4: in the hole 0.00, plastic around it 30 mm3
+  [OK] wrist servo in the forearm  -  hole -19.4: in the hole 0.00, plastic around it 30 mm3; hole +8.4: in the hole 0.00, plastic around it 30 mm3
+  [OK] gripper servo in the palm  -  hole -19.4: in the hole 0.00, plastic around it 30 mm3; hole +8.4: in the hole 0.00, plastic around it 30 mm3
+4  Horns in their pockets
+  [OK] base horn / turntable  -  overlap -0.00 mm3
+  [OK] shoulder horn / upper arm  -  overlap -0.00 mm3
+  [OK] elbow horn / forearm  -  overlap -0.00 mm3
+  [OK] wrist horn / palm  -  overlap -0.00 mm3
+  [OK] gripper horn / jaw A  -  overlap -0.00 mm3
+5  Electronics in the base
+  [OK] no parts overlap inside the base  -  9 parts, every pair
+  [OK] base servo through the lid  -  ears screwed to the lid underside
+  [OK] micro:bit top edge comes up through the lid slot (USB from above)  -  top 55.0 mm, lid top 50, guard box top 56
+  [OK] micro:bit clears the lid slot  -  1.0 mm
+  [OK] display and buttons A / B look out through the rear-wall window  -  window clear, display 20.5 mm behind the outside
+  [OK] ON / OFF lever lines up with its slot in the right wall  -  flick it with a pen tip
+  [OK] power switch clears the micro:Driver / micro:bit  -  15.1 mm
+  [OK] turntable clears the lid from -90 to +90 deg  -  gap over the ring 0.4 mm
+  [OK] switch is outside the turntable  -  24.8 mm clear
+  [OK] cable hole  -  nearest corner 45.2 mm from the base axis (turntable radius 45: the cables pass under its back edge)
+6  Gripper
+  [OK] jaws and gears never jam, 0..100 %  -  worst overlap 0.00 mm3
+  [OK] closed: the pads almost touch  -  gap 0.30 mm
+  [OK] fully open  -  41.4 mm at mid-pad, 54.0 mm at the tips
+  [OK] gear centre distance  -  18.0 mm = 2 x pitch radius 9.0
+7  Firmware numbers = CAD
+  [OK] L1  -  sketch 75, CAD 75
+  [OK] L2  -  sketch 75, CAD 75
+  [OK] Z_SH  -  sketch 95, CAD 95
+  [OK] YAW_X  -  sketch 22, CAD 22
+  [OK] U5  -  sketch 26, CAD 26
+  [OK] V5  -  sketch 9, CAD 9
+  [OK] GRIP_MAX  -  sketch 35, CAD 35
+  [OK] BOX_X0  -  sketch -72, CAD -72
+  [OK] BOX_X1  -  sketch 68, CAD 68
+  [OK] BOX_Y  -  sketch 55, CAD 55
+  [OK] BOX_TOP (lid + switch)  -  sketch 56, CAD 56
+  [OK] TT_R  -  sketch 45, CAD 45
+  [OK] TT_TOP  -  sketch 63.4, CAD 63.4
+  [OK] tower + shoulder servo  -  top 112.5, r -20.0..20.0, sideways 10.5..36.7
+  [OK] HOME  -  [90.0, 90.0, 90.0, 90.0, 50.0]
+  [OK] home pose is allowed
+8  Firmware collision guard (CAD/firmware_sim.py = the sketch's poseSafe)
+     random poses: 160 allowed of 212 tried (75 %), + 320 poses at the edge of the allowed area
+  [OK] every allowed pose is free of collisions  -  480 poses
+  [OK] the guard's shapes wrap the real arm  -  worst point outside: 0.00 mm (-)
+  [OK] neighbouring parts never overlap
+  [OK] every tick of the demo passes the guard  -  365 ticks (7.3 s at speed 5)
+  [OK] the demo moves are free of collisions  -  92 poses
+9  Demo: pick up the cube, put it down
+  [OK] pick: gripper centred over the cube  -  TCP (141.5, -50.1, 20.3), cube at (140, -50)
+  [OK] place: gripper centred over the cube  -  TCP (139.8, 55.7, 19.0), cube at (140, 55)
+  [OK] jaws open around the cube without touching it
+  [OK] grip: only the pads touch the cube  -  pads touch at 36 %, the demo closes to 40 % (servo pushes gently)
+  [OK] the cube is put down at the height it was picked up  -  TCP z 20.3 / 19.0 mm
+  [OK] step 5: carried cube clears the table  -  fingertips 36.8 mm up
+  [OK] step 6: carried cube clears the table  -  fingertips 35.9 mm up
+============================================================
+ALL CHECKS PASSED

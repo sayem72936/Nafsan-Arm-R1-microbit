@@ -1,0 +1,33 @@
+{
+    "name": "NafsanArm_microbit",
+    "version": "1.0.0",
+    "description": "NafsanArm_microbit - NAFSAN micro:bit robot",
+    "dependencies": {
+        "core": "*",
+        "bluetooth": "*"
+    },
+    "files": [
+        "main.ts",
+        "README.md"
+    ],
+    "preferredEditor": "tsprj",
+    "yotta": {
+        "config": {
+            "microbit-dal": {
+                "bluetooth": {
+                    "open": 1,
+                    "whitelist": 0,
+                    "security_level": null,
+                    "pairing_mode": 0,
+                    "partial_flashing": 1
+                }
+            }
+        }
+    },
+    "supportedTargets": [
+        "microbit"
+    ],
+    "disablesVariants": [
+        "mbdal"
+    ]
+}
